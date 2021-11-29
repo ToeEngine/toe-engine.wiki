@@ -1,0 +1,1 @@
+Nesta página será discutido o modelo e funcionamento do subsistema de processamento de entrada do usuário.
