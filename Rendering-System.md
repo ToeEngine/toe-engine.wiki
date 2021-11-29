@@ -1,0 +1,1 @@
+Aqui será discutido a arquitetura do Renderer
