@@ -1,0 +1,1 @@
+Aqui será discutido o modelo de eventos
