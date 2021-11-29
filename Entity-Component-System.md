@@ -1,0 +1,1 @@
+Nesta página será discutido o modelo entidade-componente
